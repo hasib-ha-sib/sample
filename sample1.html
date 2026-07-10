@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML5 Example">
+    <meta name="keywords" content="HTML, CSS, Web Development">
+    <meta name="author" content="Your Name">
+    <title>Complete HTML Example</title>
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        header,
+        nav,
+        section,
+        article,
+        aside,
+        footer {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>HTML5 Complete Example</h1>
+        <p>Demonstrating commonly used HTML tags.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">About</a> |
+        <a href="#">Services</a> |
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Section -->
+        <section>
+            <h2>Text Formatting</h2>
+
+            <p>This is a <strong>strong</strong> word.</p>
+            <p>This is an <em>emphasized</em> word.</p>
+            <p>This is <b>bold</b> text.</p>
+            <p>This is <i>italic</i> text.</p>
+            <p>This is <u>underlined</u> text.</p>
+            <p>This is <mark>highlighted</mark> text.</p>
+            <p>This is <small>small</small> text.</p>
+            <p>H<sub>2</sub>O</p>
+            <p>x<sup>2</sup></p>
+            <p><del>Deleted</del> <ins>Inserted</ins></p>
+            <hr>
+        </section>
+
+        <!-- Lists -->
+        <section>
+            <h2>Lists</h2>
+
+            <h3>Ordered List</h3>
+            <ol>
+                <li>Apple</li>
+                <li>Banana</li>
+                <li>Mango</li>
+            </ol>
+
+            <h3>Unordered List</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <h3>Description List</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Markup Language</dd>
+
+                <dt>CSS</dt>
+                <dd>Styling Language</dd>
+            </dl>
+        </section>
+
+        <!-- Article -->
+        <article>
+            <h2>Article</h2>
+            <p>This is an article element.</p>
+        </article>
+
+        <!-- Aside -->
+        <aside>
+            <h3>Aside</h3>
+            <p>Additional information goes here.</p>
+        </aside>
+
+        <!-- Image -->
+        <section>
+            <h2>Image</h2>
+
+            <img src="https://via.placeholder.com/300"
+                 alt="Sample Image"
+                 width="300">
+        </section>
+
+        <!-- Audio -->
+        <section>
+            <h2>Audio</h2>
+
+            <audio controls>
+                <source src="sample.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+        <!-- Video -->
+        <section>
+            <h2>Video</h2>
+
+            <video width="320" controls>
+                <source src="sample.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <!-- Table -->
+        <section>
+            <h2>Table</h2>
+
+            <table>
+                <caption>Student Information</caption>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>John</td>
+                        <td>CSE</td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Alice</td>
+                        <td>EEE</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">End of Table</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+        </section>
+
+        <!-- Form -->
+        <section>
+            <h2>Form</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Registration Form</legend>
+
+                    <label>Name:</label><br>
+                    <input type="text" placeholder="Enter Name"><br><br>
+
+                    <label>Email:</label><br>
+                    <input type="email"><br><br>
+
+                    <label>Password:</label><br>
+                    <input type="password"><br><br>
+
+                    <label>Age:</label><br>
+                    <input type="number"><br><br>
+
+                    <label>Date:</label><br>
+                    <input type="date"><br><br>
+
+                    <label>Gender:</label><br>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                    <br><br>
+
+                    <label>Skills:</label><br>
+                    <input type="checkbox"> HTML
+                    <input type="checkbox"> CSS
+                    <input type="checkbox"> JavaScript
+                    <br><br>
+
+                    <label>Country:</label><br>
+                    <select>
+                        <option>Bangladesh</option>
+                        <option>India</option>
+                        <option>USA</option>
+                    </select>
+
+                    <br><br>
+
+                    <label>Message:</label><br>
+                    <textarea rows="5" cols="30"></textarea>
+
+                    <br><br>
+
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+
+                </fieldset>
+
+            </form>
+        </section>
+
+        <!-- Progress -->
+        <section>
+            <h2>Progress</h2>
+
+            <progress value="80" max="100"></progress>
+            <br><br>
+
+            <meter value="0.7">70%</meter>
+        </section>
+
+        <!-- Details -->
+        <section>
+            <details>
+                <summary>Click to Expand</summary>
+                <p>This text is hidden until clicked.</p>
+            </details>
+        </section>
+
+        <!-- Code -->
+        <section>
+            <h2>Code Example</h2>
+
+            <pre>
+<code>
+#include &lt;stdio.h&gt;
+
+int main()
+{
+    printf("Hello World");
+}
+</code>
+            </pre>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Your Website | All Rights Reserved</p>
+
+        <address>
+            Email: info@example.com
+        </address>
+    </footer>
+
+    <script>
+        console.log("HTML Example Loaded Successfully!");
+    </script>
+
+</body>
+
+</html>
